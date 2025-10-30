@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">AP_poligonos_29_10</string>
+    <string name="api_key">TU_API_KEY_REAL</string>
+
+    <string-array name="provincias_scz">
+        <item>Andrés Ibáñez</item>
+        <item>Warnes</item>
+        <item>Obispo Santistevan</item>
+        <item>Ichilo</item>
+        <item>Sara</item>
+        <item>Cordillera</item>
+        <item>Chiquitos</item>
+        <item>Ñuflo de Chávez</item>
+        <item>Velasco</item>
+        <item>Ángel Sandoval</item>
+        <item>Germán Busch</item>
+        <item>Guarayos</item>
+        <item>Vallegrande</item>
+        <item>Florida</item>
+        <item>Manuel María Caballero</item>
+    </string-array>
+</resources>
